@@ -42,3 +42,18 @@ Ubah tampilan menjadi lebih menarik.[✅]
 Buatkan hasil untuk memisahkan BMI
 perempuan dan laki laki...[✅]
 ```
+## Pertemuan 4
+__Materi :__
+```
+cara mengambil IP dan memasukan nya pada flutter
+
+Tugas : 1.     
+Tambahkan fitur pull-to-refresh untuk memuat ulang daftar
+berita.[✅]
+
+
+2.     
+Tambahkan tombol untuk Kembali keatas Ketika sudah
+melakukan scrool ke bawah[✅]
+
+```
